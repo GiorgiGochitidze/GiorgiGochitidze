@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a full-stack developer with 3 years of experience building web applications end to end - from Next.js/React front
+I'm a Full-Stack developer with 3 years of experience building web applications end to end - from Next.js/React front
 ends to NestJS/Node back ends. I care about clean architecture, practical problem-solving, and increasingly, using AI
 tools (agents, automation, n8n workflows) to build smarter and faster.
 
